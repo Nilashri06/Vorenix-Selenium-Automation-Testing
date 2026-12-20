@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Vorenix Test Suite" parallel="false">
+
+    <test name="Vorenix Automation Testing">
+        <classes>
+            <class name="SeleniumProject.AppTest"/>
+            <class name="SeleniumProject.Tests"/>
+        </classes>
+    </test>
+
+</suite>

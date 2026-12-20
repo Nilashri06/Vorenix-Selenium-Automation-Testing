@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="8" passed="8" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-20T22:21:26 IST" name="Default suite" finished-at="2026-12-20T22:21:29 IST" duration-ms="2673">
+    <groups>
+    </groups>
+    <test started-at="2026-12-20T22:21:26 IST" name="Default test" finished-at="2026-12-20T22:21:29 IST" duration-ms="2673">
+      <class name="SeleniumProject.Base">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:SeleniumProject.Base@3754a4bf]" started-at="2026-12-20T22:21:23 IST" name="setUp" finished-at="2026-12-20T22:21:26 IST" duration-ms="2805" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:SeleniumProject.Base@3754a4bf]" started-at="2026-12-20T22:21:29 IST" name="tearDown" finished-at="2026-12-20T22:21:29 IST" duration-ms="619" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- SeleniumProject.Base -->
+      <class name="SeleniumProject.Tests">
+        <test-method signature="verifyHomePageLoads()[pri:1, instance:SeleniumProject.Tests@34e9fd99]" started-at="2026-12-20T22:21:26 IST" name="verifyHomePageLoads" finished-at="2026-12-20T22:21:27 IST" duration-ms="990" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyHomePageLoads -->
+        <test-method signature="verifyPageRefresh()[pri:2, instance:SeleniumProject.Tests@34e9fd99]" started-at="2026-12-20T22:21:27 IST" name="verifyPageRefresh" finished-at="2026-12-20T22:21:27 IST" duration-ms="422" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPageRefresh -->
+        <test-method signature="verifyPageNavigation()[pri:3, instance:SeleniumProject.Tests@34e9fd99]" started-at="2026-12-20T22:21:27 IST" name="verifyPageNavigation" finished-at="2026-12-20T22:21:28 IST" duration-ms="976" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPageNavigation -->
+        <test-method signature="verifyWebsiteURL()[pri:4, instance:SeleniumProject.Tests@34e9fd99]" started-at="2026-12-20T22:21:28 IST" name="verifyWebsiteURL" finished-at="2026-12-20T22:21:28 IST" duration-ms="17" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyWebsiteURL -->
+        <test-method signature="verifyPageTitle()[pri:5, instance:SeleniumProject.Tests@34e9fd99]" started-at="2026-12-20T22:21:28 IST" name="verifyPageTitle" finished-at="2026-12-20T22:21:28 IST" duration-ms="15" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPageTitle -->
+        <test-method signature="verifyHomepageContent()[pri:6, instance:SeleniumProject.Tests@34e9fd99]" started-at="2026-12-20T22:21:28 IST" name="verifyHomepageContent" finished-at="2026-12-20T22:21:29 IST" duration-ms="88" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyHomepageContent -->
+        <test-method signature="verifyHomepageIsDisplayed()[pri:7, instance:SeleniumProject.Tests@34e9fd99]" started-at="2026-12-20T22:21:29 IST" name="verifyHomepageIsDisplayed" finished-at="2026-12-20T22:21:29 IST" duration-ms="50" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyHomepageIsDisplayed -->
+      </class> <!-- SeleniumProject.Tests -->
+      <class name="SeleniumProject.AppTest">
+        <test-method signature="verifyTestNGSetup()[pri:0, instance:SeleniumProject.AppTest@3c41ed1d]" started-at="2026-12-20T22:21:29 IST" name="verifyTestNGSetup" finished-at="2026-12-20T22:21:29 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyTestNGSetup -->
+      </class> <!-- SeleniumProject.AppTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
